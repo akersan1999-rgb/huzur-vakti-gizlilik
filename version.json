@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "build": 6,
-  "apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk?v=1.4.1",
+  "version": "1.6.1",
+  "build": 9,
+  "apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk?v=1.6.1",
   "download_page": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
-  "notes": "v1.4.1 Pro: Sıfır boşluklu yeni cam efektli Ana Ekran Widget'ı, Kur'an sesli okuma sırasında kelime kelime sağdan sola hareket eden altın okuma çubuğu ve v1.4.0'ın tüm görsel/zekât/kaza iyileştirmeleri."
+  "notes": "v1.6.1 Pro: Gerçek Diyanet TV tarzı Ok Takipli Hatim imleci (3B altın-yakut mukabele oku, satır satır ve kelime kelime yazının tam altından sağdan sola kayar + okunan kelimeler bordo-yakut tonla ilerler), Tam Ekran 604 Sayfa Kitap Modu, tüm Dualara sesli okuma ve vakit vakit rekat duaları."
 }
