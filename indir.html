@@ -3,38 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Huzur Vakti – İndir (Android)</title>
+  <title>Huzur Vakti v1.2 — Android İndir</title>
   <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: linear-gradient(160deg, #062E25, #0B5D4B); color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-    .card { max-width: 460px; width: 100%; background: rgba(255,255,255,0.08); border: 1px solid rgba(240,199,94,0.35); border-radius: 24px; padding: 28px 22px; text-align: center; backdrop-filter: blur(8px); }
-    .badge { display: inline-block; background: rgba(240,199,94,0.18); color: #F0C75E; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 12px; }
-    h1 { margin: 0 0 8px; font-size: 30px; }
-    .sub { color: #E8D5A3; font-size: 14px; margin: 0 0 22px; }
-    .btn { display: block; width: 100%; background: #F0C75E; color: #062E25; text-decoration: none; font-weight: 700; font-size: 17px; padding: 15px 20px; border-radius: 16px; margin-bottom: 18px; }
-    ul { text-align: left; padding-left: 18px; margin: 0 0 18px; font-size: 14px; line-height: 1.7; color: #e9f2ef; }
-    .note { font-size: 12px; color: #c7dcd6; line-height: 1.5; }
-    a.link { color: #F0C75E; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #0d4a3c, #04251e);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      color: #f4f1ea;
+      padding: 20px;
+    }
+    .card {
+      max-width: 480px;
+      width: 100%;
+      background: rgba(11, 61, 50, 0.72);
+      border: 1px solid rgba(240, 199, 94, 0.42);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(240, 199, 94, 0.16);
+      color: #f0c75e;
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 34px; color: #ffffff; }
+    .sub { color: #d9c89e; font-size: 15px; margin-bottom: 24px; }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #f3cc64, #d9a736);
+      color: #062820;
+      font-size: 17px;
+      font-weight: 800;
+      text-decoration: none;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 20px rgba(240, 199, 94, 0.28);
+    }
+    ul {
+      text-align: left;
+      padding-left: 20px;
+      line-height: 1.7;
+      font-size: 14.5px;
+      color: #e6efe9;
+      margin: 0 0 20px;
+    }
+    .note { font-size: 12.5px; color: #b8ccc4; line-height: 1.5; margin-bottom: 16px; }
+    .foot { font-size: 13px; color: #cbd9d3; }
+    .foot a { color: #f0c75e; text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="card">
-    <div class="badge">Reklamsız • Ücretsiz • v1.0</div>
+    <div class="badge">Reklamsız • Ücretsiz • v1.2 Pro</div>
     <h1>Huzur Vakti</h1>
-    <p class="sub">Namaz Vakitleri • Sesli Kur'an • Kaza Takibi • Kıble</p>
-    <a class="btn" href="app-release.apk" download="HuzurVakti.apk">Android APK İndir (8.9 MB)</a>
+    <div class="sub">Namaz Vakitleri • Kitap Modu Kur'an • Tecvid • Kıble</div>
+    <a class="btn" href="app-release.apk" download>Android APK İndir (v1.2)</a>
     <ul>
-      <li>Diyanet yöntemine göre internetsiz namaz vakitleri ve canlı geri sayım</li>
-      <li>Vakit öncesi/vaktinde bildirim hatırlatmaları</li>
-      <li>Sesli Kur'an-ı Kerim, Yasin ve 30 cüz hatim planlayıcı</li>
-      <li>Kaza namazı, kaza orucu ve tarihli kaza arşivi</li>
-      <li>Dualar, sesli/titreşimli Zikirmatik, Esmaül Hüsna ve Kıble pusulası</li>
-      <li>Yakındaki camiler listesi ve yol tarifi</li>
+      <li>İnternetten günlük güncellenen 30 günlük imsakiye ve canlı geri sayım</li>
+      <li>Gerçek Kitap Modu (Mushaf), Tecvid renkli Kur'an ve 6 farklı kâri</li>
+      <li>5 vakit namaz takipçisi, kaza takibi ve Zekât hesaplayıcı</li>
+      <li>41 sahih dua, özel zikir eklemeli Zikirmatik ve Esmaül Hüsna</li>
+      <li>Cuma, Kandil ve Bayramlara özel görsel tebrik paylaşım kartları</li>
+      <li>Gelişmiş Kıble pusulası, Namaz Rehberi ve Yakındaki Camiler</li>
     </ul>
-    <p class="note">
-      Kurulum: İndirilen dosyaya dokunup "Bilinmeyen uygulamalara izin ver" seçeneğini onaylamanız yeterlidir.<br/><br/>
-      Geliştirici: <strong>Ersan Ak</strong> • <a class="link" href="index.html">Gizlilik Politikası</a>
-    </p>
+    <div class="note">
+      Kurulum: İndirilen dosyaya dokunup "Bilinmeyen uygulamalara izin ver" seçeneğini onaylamanız yeterlidir.
+    </div>
+    <div class="foot">
+      Geliştirici: <strong>Aspar</strong> • <a href="index.html">Gizlilik Politikası</a>
+    </div>
   </div>
 </body>
 </html>
