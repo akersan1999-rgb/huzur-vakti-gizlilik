@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "build": 9,
-  "apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk?v=1.6.1",
-  "download_page": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
-  "notes": "v1.6.1 Pro: Gerçek Diyanet TV tarzı Ok Takipli Hatim imleci (3B altın-yakut mukabele oku, satır satır ve kelime kelime yazının tam altından sağdan sola kayar + okunan kelimeler bordo-yakut tonla ilerler), Tam Ekran 604 Sayfa Kitap Modu, tüm Dualara sesli okuma ve vakit vakit rekat duaları."
+  "version": "1.7.0",
+  "build": 10,
+  "notes": "• Tecvidli Mushaf'ta harf/kod karışması tamamen giderildi, mukabele ok imleci harflerin tam altına hizalandı.\n• Namaz Kılınışı'na 'Erkekler İçin / Hanımlar İçin' seçici ve hanımlara özel 8 yeni fıkha uygun görsel eklendi.\n• Namaz Kılınışı sekme ikonu cami ikonuyla yenilendi.\n• Kıble Pusulası'na 3D Kâbe-i Muazzama altın madalyonu eklendi ve ham GPS koordinatı yerine şehir adı gösterimi yapıldı.\n• Dualar seslendirmesi erkek Arapça sese geçirildi.",
+  "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
+  "apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk"
 }
