@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "build": 3,
-  "notes": "Gerçek Kitap Modu (Mushaf), Tecvid renkli Kur'an, 6 kâri, internetten güncellenen imsakiye ve içerikler, 41 dua, özel gün/kandil tebrik kartları, 5 vakit namaz takibi ve Zekât hesaplayıcı!",
-  "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html"
+  "version": "1.3.0",
+  "build": 4,
+  "apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
+  "yenilikler": "Yenilenen zümrüt-altın ana ekran widget'ı ve canlı geri sayımlı kilit ekranı kartı, kaydırılabilir animasyonlu Kur'an oynatıcı, 81 il + ilçe seçici ve GPS yer adı, 33 boncuklu gerçek sesli/titreşimli Zikirmatik, artırmalı Kaza Takibi, TL (₺) Zekât ve görselli Abdest & Namaz Rehberi!"
 }
