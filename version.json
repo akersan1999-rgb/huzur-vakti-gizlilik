@@ -1,9 +1,10 @@
 {
-  "version": "4.1.0",
-  "build": 14,
+  "version": "4.3.0",
+  "build": 16,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "Huzur Vakti v4.1.0: Tüm kârilerin ses bitrate düzeltmesi ve yedek sunucu, Mushaf ve ayet kelime takibi takılma giderimi, 18 sesli Türkçe hikaye, tam ekran Mushaf üst bar düzeltmesi, 64-bit Galaxy Watch uyumu ve otomatik GitHub Releases indirme."
+  "notes": "Huzur Vakti v4.3.0 (Build 16): Yeni Selçuklu yıldızlı ve altın hilalli estetik logo, canlı Zekât piyasası (Altın, Gümüş, USD, EUR + çevrimdışı önbellek), gizli 7 dokunuşlu Yönetici Paneli, 3D kitap sayfa çevirme, kesintisiz dua ses servisi ve uzun hikayeler.",
+  "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html"
 }
