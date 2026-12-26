@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Huzur Vakti • Yönetici Paneli (Aspar)</title>
+<style>
+  :root {
+    --bg: #071b16;
+    --card: #0e2c24;
+    --card-2: #12382e;
+    --gold: #f0c75e;
+    --emerald: #10b981;
+    --warn: #f59e0b;
+    --danger: #ef4444;
+    --text: #f3f7f5;
+    --muted: #9ab5aa;
+    --border: rgba(240, 199, 94, 0.25);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at top right, #124034, var(--bg) 55%);
+    color: var(--text);
+    min-height: 100vh;
+  }
+  header {
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(7, 27, 22, 0.85);
+    backdrop-filter: blur(12px);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .badge {
+    background: rgba(240, 199, 94, 0.16);
+    color: var(--gold);
+    border: 1px solid var(--border);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  main { max-width: 1100px; margin: 0 auto; padding: 20px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .stat {
+    background: var(--card-2);
+    border-radius: 14px;
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .stat h3 { margin: 0; font-size: 26px; color: var(--gold); }
+  .stat p { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+  .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+  button, .btn {
+    background: var(--card-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13.5px;
+  }
+  button.active, .btn-primary {
+    background: var(--gold);
+    color: #0b241d;
+    border-color: var(--gold);
+  }
+  button.danger { border-color: rgba(239,68,68,0.5); color: #fca5a5; }
+  textarea, input {
+    width: 100%;
+    background: #081e18;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-family: monospace;
+    font-size: 12.5px;
+  }
+  .item {
+    background: var(--card-2);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 10px;
+  }
+  .item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .pill {
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 11px;
+  }
+  .pill-new { background: rgba(245,158,11,0.2); color: #fcd34d; }
+  .pill-done { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+  pre {
+    background: #061612;
+    padding: 10px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-size: 11.5px;
+    color: #d1fae5;
+  }
+  .muted { color: var(--muted); font-size: 13px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <strong style="font-size:18px;">Huzur Vakti • Yönetici Paneli</strong>
+    <span class="badge">Aspar • Canlı Firestore</span>
+  </div>
+  <div style="display:flex; gap:8px; flex-wrap:wrap;">
+    <a class="btn btn-primary" href="https://console.firebase.google.com/project/huzur-vakti-fba6c/firestore/databases/-default-/data" target="_blank" rel="noopener">Firebase Firestore'u Aç</a>
+    <a class="btn" href="indir.html">İndirme Sayfası</a>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="configCard">
+    <h2 style="margin-top:0; font-size:17px;">1. Canlı Bağlantı (İsteğe Bağlı Web Ayarı)</h2>
+    <p class="muted">
+      Güvenlik için bu HTML dosyasında hiçbir anahtar gömülü değildir. İsterseniz Firebase Console &rarr;
+      <em>Project settings &rarr; Your apps &rarr; Web</em> bölümünden aldığınız <code>firebaseConfig</code> JSON'unu bir kez aşağıya yapıştırın; tarayıcınızda güvenle saklanır.
+      (Ayrıca telefon uygulamasındaki <strong>Ayarlar &rarr; Yönetici Paneli (Canlı)</strong> ekranından hiçbir ayar yapmadan doğrudan izleyebilirsiniz.)
+    </p>
+    <textarea id="cfgInput" rows="5" placeholder='{"apiKey":"...","authDomain":"huzur-vakti-fba6c.firebaseapp.com","projectId":"huzur-vakti-fba6c"}'></textarea>
+    <div style="display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;">
+      <button class="btn-primary" id="connectBtn">Kaydet ve Canlı Bağlan</button>
+      <button id="clearCfgBtn">Ayarları Temizle</button>
+    </div>
+    <p class="muted" id="statusText" style="margin-bottom:0;"></p>
+  </section>
+
+  <section id="dashboard" class="hidden">
+    <div class="grid" style="margin-bottom:16px;">
+      <div class="stat"><h3 id="statFb">0</h3><p>Toplam Geri Bildirim</p></div>
+      <div class="stat"><h3 id="statFbNew">0</h3><p>Bekleyen (Yeni) Bildirim</p></div>
+      <div class="stat"><h3 id="statForum">0</h3><p>Canlı Forum Mesajı</p></div>
+      <div class="stat"><h3 id="statReports">0</h3><p>Açık Şikayet</p></div>
+    </div>
+
+    <div class="tabs">
+      <button class="active" data-tab="feedback">Geri Bildirimler</button>
+      <button data-tab="forum">Cami Forumu</button>
+      <button data-tab="reports">Şikayetler</button>
+    </div>
+
+    <div id="tab-feedback"></div>
+    <div id="tab-forum" class="hidden"></div>
+    <div id="tab-reports" class="hidden"></div>
+  </section>
+</main>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+  import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
+  import {
+    getFirestore, collection, collectionGroup, doc, onSnapshot,
+    updateDoc, deleteDoc, query, orderBy, limit
+  } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+
+  const CFG_KEY = "huzur_admin_firebase_cfg";
+  const cfgInput = document.getElementById("cfgInput");
+  const statusText = document.getElementById("statusText");
+  const dashboard = document.getElementById("dashboard");
+
+  document.querySelectorAll(".tabs button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tabs button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const target = btn.dataset.tab;
+      ["feedback", "forum", "reports"].forEach(t => {
+        document.getElementById("tab-" + t).classList.toggle("hidden", t !== target);
+      });
+    });
+  });
+
+  function esc(str) {
+    return String(str ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;");
+  }
+
+  async function connect(cfg) {
+    try {
+      statusText.textContent = "Bağlanıyor...";
+      const app = initializeApp(cfg);
+      const auth = getAuth(app);
+      await signInAnonymously(auth);
+      const db = getFirestore(app);
+      dashboard.classList.remove("hidden");
+      statusText.textContent = "Canlı bağlantı aktif: " + (cfg.projectId || "huzur-vakti-fba6c");
+
+      // Geri bildirimler
+      const fbQ = query(collection(db, "geri_bildirimler"), orderBy("istemciTarih", "desc"), limit(100));
+      onSnapshot(fbQ, (snap) => {
+        const items = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        document.getElementById("statFb").textContent = items.length;
+        document.getElementById("statFbNew").textContent = items.filter(x => (x.durum || "yeni") === "yeni").length;
+        const host = document.getElementById("tab-feedback");
+        if (!items.length) {
+          host.innerHTML = '<div class="card muted">Henüz geri bildirim yok.</div>';
+          return;
+        }
+        host.innerHTML = items.map(it => {
+          const done = it.durum === "cozuldu";
+          const logs = Array.isArray(it.loglar) && it.loglar.length
+            ? `<pre>${esc(it.loglar.join("\n---\n"))}</pre>` : "";
+          return `<div class="item">
+            <div class="item-top">
+              <div><span class="pill ${done ? 'pill-done' : 'pill-new'}">${done ? 'ÇÖZÜLDÜ' : 'YENİ'}</span> &nbsp; <strong>${esc(it.surum || '-')}</strong></div>
+              <span>${esc((it.istemciTarih || '').replace('T', ' ').slice(0, 16))}</span>
+            </div>
+            <div style="margin-bottom:8px; line-height:1.45;">${esc(it.aciklama)}</div>
+            ${logs}
+            <div style="display:flex; gap:8px; margin-top:8px;">
+              <button data-fb-toggle="${esc(it.id)}" data-next="${done ? 'yeni' : 'cozuldu'}">${done ? 'Yeniden Aç' : 'Çözüldü İşaretle'}</button>
+              <button class="danger" data-fb-del="${esc(it.id)}">Sil</button>
+            </div>
+          </div>`;
+        }).join("");
+        host.querySelectorAll("[data-fb-toggle]").forEach(b => {
+          b.onclick = () => updateDoc(doc(db, "geri_bildirimler", b.dataset.fbToggle), { durum: b.dataset.next });
+        });
+        host.querySelectorAll("[data-fb-del]").forEach(b => {
+          b.onclick = () => deleteDoc(doc(db, "geri_bildirimler", b.dataset.fbDel));
+        });
+      });
+
+      // Forum mesajları
+      const fmQ = query(collectionGroup(db, "mesajlar"), orderBy("istemciMs", "desc"), limit(100));
+      onSnapshot(fmQ, (snap) => {
+        const items = snap.docs.map(d => ({ path: d.ref.path, ...d.data() }));
+        document.getElementById("statForum").textContent = items.length;
+        const host = document.getElementById("tab-forum");
+        if (!items.length) {
+          host.innerHTML = '<div class="card muted">Henüz canlı forum mesajı yok.</div>';
+          return;
+        }
+        host.innerHTML = items.map(m => {
+          const blocked = m.durum === "engellendi";
+          return `<div class="item">
+            <div class="item-top">
+              <strong>${esc(m.camiAdi || 'Cami')} • ${esc(m.kategori || 'Sohbet')}</strong>
+              <span>${m.istemciMs ? new Date(m.istemciMs).toLocaleString('tr-TR') : ''}</span>
+            </div>
+            <div style="color:var(--gold); font-size:12px; font-weight:700;">${esc(m.yazarAd || 'Cemaat Üyesi')}</div>
+            <div style="margin:6px 0; ${blocked ? 'text-decoration:line-through; opacity:0.6;' : ''}">${esc(m.metin)}</div>
+            <div style="display:flex; gap:8px;">
+              <button data-fm-toggle="${esc(m.path)}" data-next="${blocked ? 'yayinda' : 'engellendi'}">${blocked ? 'Yayına Al' : 'Gizle'}</button>
+              <button class="danger" data-fm-del="${esc(m.path)}">Kalıcı Sil</button>
+            </div>
+          </div>`;
+        }).join("");
+        host.querySelectorAll("[data-fm-toggle]").forEach(b => {
+          b.onclick = () => updateDoc(doc(db, b.dataset.fmToggle), { durum: b.dataset.next });
+        });
+        host.querySelectorAll("[data-fm-del]").forEach(b => {
+          b.onclick = () => deleteDoc(doc(db, b.dataset.fmDel));
+        });
+      });
+
+      // Şikayetler
+      onSnapshot(query(collection(db, "sikayetler"), limit(100)), (snap) => {
+        const items = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        document.getElementById("statReports").textContent = items.length;
+        const host = document.getElementById("tab-reports");
+        if (!items.length) {
+          host.innerHTML = '<div class="card muted">Açık şikayet yok.</div>';
+          return;
+        }
+        host.innerHTML = items.map(s => `<div class="item">
+          <div class="item-top"><strong>${esc(s.camiAdi || '-')} • ${esc(s.sebep || '-')}</strong></div>
+          <div style="margin-bottom:8px;">${esc(s.mesajMetni)}</div>
+          <button data-rep-del="${esc(s.id)}">İncelendi / Kapat</button>
+        </div>`).join("");
+        host.querySelectorAll("[data-rep-del]").forEach(b => {
+          b.onclick = () => deleteDoc(doc(db, "sikayetler", b.dataset.repDel));
+        });
+      });
+    } catch (e) {
+      statusText.textContent = "Bağlantı hatası: " + e.message;
+    }
+  }
+
+  document.getElementById("connectBtn").onclick = () => {
+    try {
+      const cfg = JSON.parse(cfgInput.value.trim());
+      localStorage.setItem(CFG_KEY, JSON.stringify(cfg));
+      connect(cfg);
+    } catch {
+      statusText.textContent = "Geçerli bir JSON config yapıştırın.";
+    }
+  };
+
+  document.getElementById("clearCfgBtn").onclick = () => {
+    localStorage.removeItem(CFG_KEY);
+    cfgInput.value = "";
+    dashboard.classList.add("hidden");
+    statusText.textContent = "Tarayıcıdaki ayar temizlendi.";
+  };
+
+  const saved = localStorage.getItem(CFG_KEY);
+  if (saved) {
+    cfgInput.value = saved;
+    connect(JSON.parse(saved));
+  }
+</script>
+</body>
+</html>
