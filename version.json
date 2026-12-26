@@ -1,8 +1,9 @@
 {
-  "version": "2.0.0",
-  "build": 11,
-  "notes": "• 15 Vakıf (Secâvend) durağı ve 18 Tecvid kuralı rehberi eklendi; Mushaf'ta renkli harfe dokununca kuralı anında gösteriliyor.\n• Titreyen ok takibi kaldırılıp sıfır titremeli stilize gölgeli kelime vurgusuna geçildi.\n• 32 Farz rehberi, 25 Peygamberin hayatı/kıssaları/mucizeleri ve yeni dualar (Haşr son 3 ayet sesli, Cenaze, Nikâh, Sofra, Cuma Hutbesi) eklendi.\n• 5 yeni bildirim sesi, Samsung Galaxy Watch (Wear OS) uygulaması ve Cami Cemaati Forumu (Yakında) eklendi.",
-  "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
-  "apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk",
-  "watch_apk_url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/huzur-vakti-saat.apk"
+  "version": "4.0.0",
+  "build": 13,
+  "watchVersion": "4.0.0",
+  "watchBuild": 3,
+  "downloadUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk",
+  "watchDownloadUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/huzur-vakti-saat.apk",
+  "notes": "Huzur Vakti v4.0.0 Pro: Büyük Yazı/Sade Mod ve Çocuk Modu, figürsüz animasyonlu Kıssalar & Hikayeler, Cami Forumu Türkçe moderasyon + KVKK, Diyanet API önbellek altyapısı, Hata Bildir ve Saat içi güncelleme bildirim desteği."
 }

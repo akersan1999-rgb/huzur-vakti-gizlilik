@@ -1,163 +1,85 @@
 {
-  "surum": 1,
+  "guncellemeTarihi": "2026-12-25",
   "ekDualar": [
     {
-      "id": "uzak_huzur_duasi",
-      "kategori": "Şifa & Huzur",
-      "baslik": "Gönül Huzuru ve Sekînet Duası",
-      "arapca": "اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا",
-      "okunus": "Allâhümme âti nefsî takvâhâ ve zekkihâ ente hayru men zekkâhâ.",
-      "anlam": "Allah'ım! Nefsime takvasını ver ve onu arındır; onu en güzel arındıracak olan Sensin.",
-      "kaynak": "Müslim, Zikir 73"
+      "id": "online_huzur_1",
+      "kategori": "Sıkıntı & Huzur",
+      "baslik": "Gönül Ferahlığı ve Huzur Duası",
+      "arapca": "اللَّهُمَّ إِنِّي أَسْأَلُكَ نَفْسًا بِكَ مُطْمَئِنَّةً، تُؤْمِنُ بِلِقَائِكَ، وَتَرْضَى بِقَضَائِكَ، وَتَقْنَعُ بِعَطَائِكَ",
+      "okunus": "Allâhümme innî es'elüke nefsen bike mutmeinneten, tü'minü bi-likâike ve terdâ bi-kadâike ve tekna'u bi-atâik.",
+      "anlam": "Allah'ım! Senden, seninle huzur bulan, sana kavuşacağına inanan, hükmüne razı olan ve verdiğine kanaat eden bir gönül diliyorum.",
+      "kaynak": "Taberânî, el-Mu'cemü'l-Kebîr"
+    },
+    {
+      "id": "online_bereket_1",
+      "kategori": "Rızık & Bereket",
+      "baslik": "Helal Rızık ve Borçtan Kurtulma Duası",
+      "arapca": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+      "okunus": "Allâhümmekfinî bi-halâlike an harâmike ve ağninî bi-fadlike ammen sivâk.",
+      "anlam": "Allah'ım! Beni helal rızkınla yetindirip haramdan uzak tut; lütfunla senden başkasına muhtaç eyleme.",
+      "kaynak": "Tirmizî, Deavât 110"
+    },
+    {
+      "id": "online_aile_1",
+      "kategori": "Aile & Hane",
+      "baslik": "Aile Huzuru ve Salih Nesil Duası (Furkân 74)",
+      "arapca": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "okunus": "Rabbenâ heb lenâ min ezvâcinâ ve zürriyyâtinâ kurrate a'yünin vec'alnâ lil-müttekîne imâmâ.",
+      "anlam": "Rabbimiz! Bize eşlerimizden ve nesillerimizden göz aydınlığı olacak kimseler lütfet ve bizi takva sahiplerine önder eyle.",
+      "kaynak": "Furkân Suresi, 74. Ayet"
+    },
+    {
+      "id": "online_sifa_1",
+      "kategori": "Şifa & Afiyet",
+      "baslik": "Beden ve Ruh Afiyeti Duası",
+      "arapca": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ",
+      "okunus": "Allâhümme âfinî fî bedenî, Allâhümme âfinî fî sem'î, Allâhümme âfinî fî basarî, lâ ilâhe illâ ent.",
+      "anlam": "Allah'ım! Bedenime, kulağıma ve gözüme afiyet ver. Senden başka ilah yoktur.",
+      "kaynak": "Ebû Dâvûd, Edeb 101"
+    },
+    {
+      "id": "online_sabah_1",
+      "kategori": "Sabah-Akşam",
+      "baslik": "Faydalı İlim ve Makbul Amel Duası",
+      "arapca": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+      "okunus": "Allâhümme innî es'elüke ilmen nâfi'an ve rızkan tayyiben ve amelen mütekabbelâ.",
+      "anlam": "Allah'ım! Senden faydalı ilim, helal ve temiz rızık, kabul olunmuş salih amel istiyorum.",
+      "kaynak": "İbn Mâce, İkâmetü's-Salât 32"
+    },
+    {
+      "id": "online_yolculuk_1",
+      "kategori": "Günlük",
+      "baslik": "Hayırlı Başlangıç ve Kolaylık Duası (İsrâ 80)",
+      "arapca": "رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَلْ لِي مِنْ لَدُنْكَ سُلْطَانًا نَصِيرًا",
+      "okunus": "Rabbi edhılnî müdhale sıdkın ve ahricnî muhrace sıdkın vec'al lî min ledünke sultânen nasîrâ.",
+      "anlam": "Rabbim! Gireceğim yere doğrulukla girmemi, çıkacağım yerden doğrulukla çıkmamı sağla ve katından bana yardımcı bir güç ver.",
+      "kaynak": "İsrâ Suresi, 80. Ayet"
     }
   ],
   "ekSozler": [
     {
       "soz": "Kalpler ancak Allah'ı anmakla huzur bulur.",
-      "kaynak": "Ra'd, 28"
+      "kaynak": "Ra'd Suresi, 28. Ayet"
+    },
+    {
+      "soz": "Şüphesiz güçlükle beraber bir kolaylık vardır.",
+      "kaynak": "İnşirah Suresi, 5. Ayet"
+    },
+    {
+      "soz": "İnsanların en hayırlısı, insanlara en faydalı olanıdır.",
+      "kaynak": "Buhârî / Taberânî"
     },
     {
       "soz": "Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz.",
       "kaynak": "Buhârî, İlim 11"
-    }
-  ],
-  "diniGunler": [
-    {
-      "ad": "Miraç Kandili",
-      "tarih": "2027-01-04",
-      "hicri": "26 Receb 1448",
-      "paylasimAnahtar": "mirac"
     },
     {
-      "ad": "Berat Kandili",
-      "tarih": "2027-01-22",
-      "hicri": "14 Şaban 1448",
-      "paylasimAnahtar": "berat"
+      "soz": "Kim Allah'a güvenirse O, ona yeter.",
+      "kaynak": "Talâk Suresi, 3. Ayet"
     },
     {
-      "ad": "Ramazan Başlangıcı",
-      "tarih": "2027-02-08",
-      "hicri": "1 Ramazan 1448",
-      "paylasimAnahtar": "ramazan"
-    },
-    {
-      "ad": "Kadir Gecesi",
-      "tarih": "2027-03-05",
-      "hicri": "26 Ramazan 1448",
-      "paylasimAnahtar": "kadir"
-    },
-    {
-      "ad": "Ramazan Bayramı (1. Gün)",
-      "tarih": "2027-03-09",
-      "hicri": "1 Şevval 1448",
-      "paylasimAnahtar": "ramazan_bayrami"
-    },
-    {
-      "ad": "Kurban Bayramı (1. Gün)",
-      "tarih": "2027-05-16",
-      "hicri": "10 Zilhicce 1448",
-      "paylasimAnahtar": "kurban_bayrami"
-    },
-    {
-      "ad": "Hicri Yılbaşı",
-      "tarih": "2027-06-06",
-      "hicri": "1 Muharrem 1449",
-      "paylasimAnahtar": "hicri_yilbasi"
-    },
-    {
-      "ad": "Aşure Günü",
-      "tarih": "2027-06-15",
-      "hicri": "10 Muharrem 1449",
-      "paylasimAnahtar": "asure"
-    },
-    {
-      "ad": "Mevlid Kandili",
-      "tarih": "2027-08-13",
-      "hicri": "11 Rebiülevvel 1449",
-      "paylasimAnahtar": "mevlid"
-    },
-    {
-      "ad": "Üç Ayların Başlangıcı",
-      "tarih": "2027-11-29",
-      "hicri": "1 Receb 1449",
-      "paylasimAnahtar": "uc_aylar"
-    },
-    {
-      "ad": "Regaib Kandili",
-      "tarih": "2027-12-02",
-      "hicri": "4 Receb 1449",
-      "paylasimAnahtar": "regaib"
-    },
-    {
-      "ad": "Miraç Kandili",
-      "tarih": "2027-12-24",
-      "hicri": "26 Receb 1449",
-      "paylasimAnahtar": "mirac"
-    }
-  ],
-  "ozelPaylasimlar": [
-    {
-      "anahtar": "cuma",
-      "baslik": "Hayırlı Cumalar",
-      "arapca": "جُمُعَةٌ مُبَارَكَةٌ",
-      "mesaj": "Gönüllerin huzurla dolduğu, duaların kabul olduğu bereketli ve hayırlı bir Cuma günü dilerim. Cumanız mübarek olsun.",
-      "altNot": "Cuma Tebriği"
-    },
-    {
-      "anahtar": "regaib",
-      "baslik": "Regaib Kandiliniz Mübarek Olsun",
-      "arapca": "اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبَ وَشَعْبَانَ وَبَلِّغْنَا رَمَضَانَ",
-      "mesaj": "Rahmet ve mağfiret kapılarının açıldığı bu mübarek gecede dualarınız kabul, gönlünüz huzurla dolsun. Regaib Kandiliniz mübarek olsun.",
-      "altNot": "Regaib Kandili"
-    },
-    {
-      "anahtar": "mirac",
-      "baslik": "Miraç Kandiliniz Mübarek Olsun",
-      "arapca": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا",
-      "mesaj": "Gönüllerimizin arındığı, namazın müminlere hediye edildiği bu kutlu gecede tüm dualarınız makbul olsun. Miraç Kandiliniz mübarek olsun.",
-      "altNot": "Miraç Kandili"
-    },
-    {
-      "anahtar": "berat",
-      "baslik": "Berat Kandiliniz Mübarek Olsun",
-      "arapca": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا",
-      "mesaj": "Bağışlanma, arınma ve kurtuluş gecesi olan Berat Kandiliniz mübarek olsun. Rabbim hanenize sağlık, huzur ve bereket nasip etsin.",
-      "altNot": "Berat Kandili"
-    },
-    {
-      "anahtar": "ramazan",
-      "baslik": "Hoş Geldin Ya Şehr-i Ramazan",
-      "arapca": "شَهْرُ رَمَضَانَ الَّذِي أُنْزِلَ فِيهِ الْقُرْآنُ",
-      "mesaj": "On bir ayın sultanı Ramazan-ı Şerif hanenize bereket, kalbinize huzur ve sofranıza bolluk getirsin. Hayırlı Ramazanlar.",
-      "altNot": "Ramazan-ı Şerif"
-    },
-    {
-      "anahtar": "kadir",
-      "baslik": "Kadir Geceniz Mübarek Olsun",
-      "arapca": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ",
-      "mesaj": "Bin aydan daha hayırlı olan Kadir Gecesi'nde yapılan tüm dualar kabul, günahlar affolsun. Kadir Geceniz mübarek olsun.",
-      "altNot": "Kadir Gecesi"
-    },
-    {
-      "anahtar": "ramazan_bayrami",
-      "baslik": "Ramazan Bayramınız Mübarek Olsun",
-      "arapca": "عِيدُكُمْ مُبَارَكٌ وَكُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ",
-      "mesaj": "Sevdiklerinizle birlikte sağlık, neşe ve huzur içinde geçecek nice güzel bayramlar dilerim. Ramazan Bayramınız mübarek olsun.",
-      "altNot": "Ramazan Bayramı"
-    },
-    {
-      "anahtar": "kurban_bayrami",
-      "baslik": "Kurban Bayramınız Mübarek Olsun",
-      "arapca": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
-      "mesaj": "Paylaşmanın, kardeşliğin ve şükrün bayramında dualarınız kabul, sofranız bereketli olsun. Kurban Bayramınız mübarek olsun.",
-      "altNot": "Kurban Bayramı"
-    },
-    {
-      "anahtar": "mevlid",
-      "baslik": "Mevlid Kandiliniz Mübarek Olsun",
-      "arapca": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ",
-      "mesaj": "Âlemlere rahmet olarak gönderilen Peygamber Efendimiz'in (s.a.v.) dünyayı teşrifinin yıl dönümü mübarek olsun. Dualarda buluşmak dileğiyle.",
-      "altNot": "Mevlid Kandili"
+      "soz": "Güzel söz sadakadır.",
+      "kaynak": "Buhârî, Edeb 34"
     }
   ]
 }

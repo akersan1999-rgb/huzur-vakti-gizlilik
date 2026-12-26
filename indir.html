@@ -3,72 +3,157 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Huzur Vakti v2.0.0 Pro İndir (Telefon &amp; Galaxy Watch)</title>
+  <title>Huzur Vakti v4.0 Pro — İndir (Telefon &amp; Samsung Galaxy Watch)</title>
   <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: linear-gradient(160deg, #062E25, #0B5D4B 55%, #051F1A); color: #F5F2EA; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-    .card { max-width: 540px; width: 100%; background: rgba(255,255,255,0.08); border: 1px solid rgba(240,199,94,0.45); border-radius: 26px; padding: 28px 24px; backdrop-filter: blur(10px); box-shadow: 0 20px 50px rgba(0,0,0,0.35); text-align: center; }
-    .badge { display: inline-block; padding: 5px 14px; border-radius: 20px; background: rgba(240,199,94,0.18); color: #F6D97A; font-weight: 700; font-size: 12px; letter-spacing: 0.6px; }
-    h1 { margin: 12px 0 6px; font-size: 28px; color: #FFFFFF; }
-    .sub { color: #CBE0D8; font-size: 14px; margin-bottom: 20px; line-height: 1.5; }
-    .btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 15px 18px; border-radius: 16px; background: linear-gradient(90deg, #F0C75E, #E0AE38); color: #05261F; font-weight: 800; font-size: 16px; text-decoration: none; box-shadow: 0 10px 24px rgba(240,199,94,0.28); transition: transform 0.15s; }
-    .btn:active { transform: scale(0.98); }
-    .btn-watch { margin-top: 12px; background: rgba(240,199,94,0.14); color: #F6D97A; border: 1.5px solid rgba(240,199,94,0.65); box-shadow: none; font-size: 15px; }
-    .link-row { display: flex; gap: 8px; margin-top: 10px; }
-    .copy-btn { flex: 1; padding: 9px 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.18); background: rgba(0,0,0,0.22); color: #D7EAE3; font-size: 12px; font-weight: 600; cursor: pointer; }
-    .copy-btn:hover { background: rgba(255,255,255,0.1); }
-    details { text-align: left; margin-top: 14px; background: rgba(0,0,0,0.22); border: 1px solid rgba(240,199,94,0.25); border-radius: 14px; padding: 12px 14px; font-size: 13px; color: #DCEBE5; }
-    summary { cursor: pointer; font-weight: 700; color: #F6D97A; list-style: none; }
-    summary::-webkit-details-marker { display: none; }
-    details ol { margin: 10px 0 6px; padding-left: 18px; line-height: 1.6; }
-    details .note { font-size: 12px; color: #A6C3B9; margin-top: 6px; }
-    ul.feat { text-align: left; margin: 20px 0 16px; padding-left: 18px; color: #E7F0EC; font-size: 13.5px; line-height: 1.65; }
-    .foot { margin-top: 16px; font-size: 12px; color: #A6C3B9; }
-    .foot a { color: #F6D97A; text-decoration: none; }
+    :root {
+      --bg: #051612;
+      --card: #0c2620;
+      --border: rgba(240, 199, 94, 0.38);
+      --gold: #f0c75e;
+      --mint: #5eead4;
+      --text: #f3faf7;
+      --muted: #b0cdc3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #0d3a2f 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 16px 48px;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #0d4a3c, #07221b);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(240, 199, 94, 0.16);
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 30px; margin-bottom: 8px; }
+    .sub { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(94, 234, 212, 0.22);
+      border-radius: 20px;
+      padding: 20px;
+      text-align: left;
+    }
+    .card h2 { font-size: 18px; color: var(--gold); margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 14px; }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 14.5px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, #f5cf6b, #e3a72f);
+      color: #051c16;
+    }
+    .btn-watch {
+      background: linear-gradient(90deg, #5eead4, #14b8a6);
+      color: #04221b;
+    }
+    .btn-copy {
+      background: rgba(255,255,255,0.08);
+      color: var(--text);
+      font-size: 12.5px;
+      padding: 9px 12px;
+    }
+    .section {
+      margin-top: 20px;
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .section h3 { color: var(--mint); font-size: 16px; margin-bottom: 10px; }
+    ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 6px; }
+    footer {
+      text-align: center;
+      color: #7ea398;
+      font-size: 12.5px;
+      margin-top: 26px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <span class="badge">YENİ SÜRÜM • v2.0.0 PRO</span>
-    <h1>Huzur Vakti</h1>
-    <div class="sub">Reklamsız Namaz Vakitleri, Tecvidli Kur'an-ı Kerim, Görselli Namaz Rehberi &amp; Samsung Galaxy Watch Desteği</div>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge">v4.0.0 PRO • TAMAMEN REKLAMSIZ</div>
+      <h1>Huzur Vakti</h1>
+      <p class="sub">Namaz Vakitleri, Sesli &amp; Tecvidli Mushaf, Gerçekçi Tesbih, Dualar, Kıble ve Samsung Galaxy Watch (Wear OS) Desteği</p>
 
-    <a class="btn" href="app-release.apk?v=2.0.0" download="HuzurVakti_v2.0.0_Telefon.apk">📱 Telefon İçin İndir (Android APK)</a>
-    <a class="btn btn-watch" href="huzur-vakti-saat.apk?v=2.0.0" download="HuzurVakti_v2.0.0_GalaxyWatch.apk">⌚ Samsung Galaxy Watch İndir (Wear OS APK)</a>
+      <div class="grid">
+        <div class="card">
+          <h2>Android Telefon (v4.0.0 Pro)</h2>
+          <p>Tüm Android cihazlarla uyumlu, reklamsız ve çevrimiçi güncellenen tam sürüm.</p>
+          <a class="btn btn-primary" href="./app-release.apk" download>Telefon APK İndir (v4.0.0)</a>
+          <button class="btn btn-copy" onclick="kopyala('https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk', this)">İndirme Linkini Kopyala</button>
+        </div>
 
-    <div class="link-row">
-      <button class="copy-btn" onclick="copyLink('https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/app-release.apk', this)">🔗 Telefon Linkini Kopyala</button>
-      <button class="copy-btn" onclick="copyLink('https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/huzur-vakti-saat.apk', this)">🔗 Saat Linkini Kopyala</button>
+        <div class="card">
+          <h2>Samsung Galaxy Watch (v4.0.0)</h2>
+          <p>Wear OS (Watch 4/5/6/7/8) için 32-bit uyumlu, 81 il destekli özel saat uygulaması.</p>
+          <a class="btn btn-watch" href="./huzur-vakti-saat.apk" download>Saat APK İndir (Wear OS)</a>
+          <button class="btn btn-copy" onclick="kopyala('https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/huzur-vakti-saat.apk', this)">Saat Linkini Kopyala</button>
+        </div>
+      </div>
     </div>
 
-    <details>
-      <summary>⌚ Samsung Galaxy Watch'a Nasıl Kurulur? (Tıkla)</summary>
-      <ol>
-        <li>Yukarıdan <strong>Samsung Galaxy Watch APK</strong> dosyasını telefonuna indir.</li>
-        <li>Saatte <strong>Ayarlar → Saat hakkında → Yazılım bilgileri</strong> kısmında <em>Yazılım sürümü</em>ne 7 kez dokunup Geliştirici Seçenekleri'ni, ardından <strong>ADB hata ayıklama</strong> ve <strong>Kablosuz hata ayıklama</strong>yı aç (telefon ve saat aynı Wi-Fi'da olsun).</li>
-        <li>Telefonuna Google Play'den <strong>Wear Installer 2</strong> (veya Bugjaeger) kur, saatle kablosuz eşle ve indirdiğin <code>huzur-vakti-saat.apk</code> dosyasını saate gönder.</li>
-      </ol>
-      <div class="note">Not: Wear OS güvenlik kuralları gereği saat tarayıcısından tek tıkla APK kurulumu kapalıdır; en hızlı yöntem telefon üzerinden Wi-Fi ile göndermektir.</div>
-    </details>
+    <div class="section">
+      <h3>v4.0.0 Pro Yenilikleri</h3>
+      <ul>
+        <li><strong>Bildirim Güvenilirliği:</strong> Vakit bazlı aç/kapa seçimi ve hatalı geri sayım/erken bildirim düzeltmeleri.</li>
+        <li><strong>3D Fiziksel Tesbih:</strong> Ahşap boncuk sesli, 4 farklı malzeme temalı (Kuka, Kehribar, Zümrüt, Oltu) dokunmalı ve kaydırmalı tesbih.</li>
+        <li><strong>Akıcı Mushaf Okuma:</strong> Titreme ve satır kayması giderildi, katlanabilir mini ses çubuğu ve modern üst Tecvid bildirimi eklendi.</li>
+        <li><strong>Canlı GPS Camiler &amp; Esma Zikri:</strong> Anlık GPS ile gerçek mesafe ölçümü; Esmaül Hüsna'da dokununca açılan zikir ve paylaşım kartı.</li>
+        <li><strong>Samsung Galaxy Watch v4.0:</strong> Geri kaydırmada kapanma sorunu çözüldü, 81 il + Bandırma tam şehir seçici eklendi.</li>
+      </ul>
+    </div>
 
-    <ul class="feat">
-      <li>15 Vakıf (Secâvend) durağı, 18 Tecvid kuralı ve Mushaf'ta renkli harfe dokununca anında kural gösterimi</li>
-      <li>32 Farz rehberi, 25 Peygamberin hayatı &amp; mucizeleri ve sesli yeni dualar (Haşr son 3 ayet, Cenaze, Nikâh, Sofra, Cuma Hutbesi)</li>
-      <li>Erkekler ve Hanımlar için görselli Abdest &amp; Namaz Rehberi, 3D Kâbe pusulası</li>
-      <li>5 farklı ezan/uyarı sesi, zümrüt-altın ana ekran widget'ı ve kilit ekranı geri sayımı</li>
-      <li>Bağımsız Samsung Galaxy Watch (Wear OS) uygulaması: vakit kadranı, Kıldım takibi, titreşimli Zikirmatik ve canlı Kıble pusulası</li>
-    </ul>
-
-    <div class="foot">Geliştirici: <strong>Aspar</strong> • <a href="index.html">Gizlilik Politikası</a></div>
+    <footer>
+      Geliştirici: <strong>Aspar</strong> • <a href="./index.html">Gizlilik Politikası</a>
+    </footer>
   </div>
 
   <script>
-    function copyLink(url, btn) {
+    function kopyala(url, btn) {
       if (navigator.clipboard) {
         navigator.clipboard.writeText(url).then(function() {
-          var old = btn.textContent;
-          btn.textContent = '✓ Kopyalandı!';
-          setTimeout(function() { btn.textContent = old; }, 1800);
+          const eski = btn.textContent;
+          btn.textContent = 'Kopyalandı ✓';
+          setTimeout(() => btn.textContent = eski, 2000);
         });
       }
     }
