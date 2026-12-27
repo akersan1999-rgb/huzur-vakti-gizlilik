@@ -1,10 +1,10 @@
 {
-  "version": "4.3.0",
-  "build": 16,
+  "version": "4.4.0",
+  "build": 17,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "Huzur Vakti v4.3.0 (Build 16): Yeni Selçuklu yıldızlı ve altın hilalli estetik logo, canlı Zekât piyasası (Altın, Gümüş, USD, EUR + çevrimdışı önbellek), gizli 7 dokunuşlu Yönetici Paneli, 3D kitap sayfa çevirme, kesintisiz dua ses servisi ve uzun hikayeler.",
+  "notes": "v4.4.0 (Build 17): Gerçek ahşap tesbih sesi ve titreşimi, Erkekler/Hanımlar ayrı doğrulamalı Cami Forumu, temizlenmiş Ana Ekran, Kaza ifadeleri, 32 Farz yeşil onay tiki, Ramazan geri sayımı, 1 yıllık geçmiş Dini Günler, 3D Mushaf sayfa çevirme ve geliştirilmiş Kıble pusulası.",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html"
 }
