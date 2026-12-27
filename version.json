@@ -1,10 +1,10 @@
 {
-  "version": "4.4.0",
-  "build": 17,
+  "version": "4.5.0",
+  "build": 18,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "v4.4.0 (Build 17): Gerçek ahşap tesbih sesi ve titreşimi, Erkekler/Hanımlar ayrı doğrulamalı Cami Forumu, temizlenmiş Ana Ekran, Kaza ifadeleri, 32 Farz yeşil onay tiki, Ramazan geri sayımı, 1 yıllık geçmiş Dini Günler, 3D Mushaf sayfa çevirme ve geliştirilmiş Kıble pusulası.",
+  "notes": "v4.5.0 (Build 18): Tam yetkili Cami Forumu rol sistemi (Baş Yönetici / Alt Yönetici / Cemaat), cinsiyet kilidi, Yönetici Paneli Üyeler & Yetkiler sekmesi, düzeltilmiş Kitap Modu, sesli dualar üst sırada ve resmi iletişim e-postası (aspardeveloper@gmail.com).",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html"
 }
