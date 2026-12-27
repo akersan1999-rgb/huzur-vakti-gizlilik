@@ -81,5 +81,17 @@
       "soz": "Güzel söz sadakadır.",
       "kaynak": "Buhârî, Edeb 34"
     }
+  ],
+  "guncellemeModu": "haftalik",
+  "haftalikHikayeler": [
+    {
+      "id": "haftalik_2026_w52_1",
+      "baslik": "Haftanın Kıssası: Sadaka Taşı Geleneği",
+      "kategori": "Haftalık Yeni",
+      "sure": "2 dk okuma",
+      "ozet": "Osmanlı mahallelerinde veren elin alan eli görmediği zarif yardımlaşma kültürü.",
+      "icerik": "Eski İstanbul ve Anadolu mahallelerinde cami avlularının sessiz köşelerinde oyuklu mermer sütunlar bulunurdu. İmkânı olanlar gece vakti bu taşın oyuğuna para bırakır, ihtiyacı olanlar ise yalnızca ihtiyacı kadarını alıp kalanını başka bir muhtaca bırakırdı.",
+      "ibret": "En makbul iyilik, insan onurunu koruyarak gizlice yapılandır."
+    }
   ]
 }
