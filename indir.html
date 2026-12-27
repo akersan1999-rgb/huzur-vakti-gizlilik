@@ -3,105 +3,130 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Huzur Vakti v4.0 Pro — İndir (Telefon &amp; Samsung Galaxy Watch)</title>
+  <title>Huzur Vakti — Reklamsız Namaz Vakitleri &amp; Kur'an İndir</title>
+  <link rel="icon" type="image/png" href="logo.png" />
   <style>
     :root {
-      --bg: #051612;
-      --card: #0c2620;
-      --border: rgba(240, 199, 94, 0.38);
-      --gold: #f0c75e;
-      --mint: #5eead4;
-      --text: #f3faf7;
-      --muted: #b0cdc3;
+      --bg: #071a15;
+      --card: #0e2a22;
+      --border: rgba(229, 193, 88, 0.28);
+      --gold: #e5c158;
+      --gold-dark: #c59b27;
+      --text: #f5f8f6;
+      --muted: #b8d0c7;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #0d3a2f 0%, var(--bg) 60%);
+      background: radial-gradient(circle at top, #0f3d30 0%, var(--bg) 55%);
       color: var(--text);
       min-height: 100vh;
-      padding: 28px 16px 48px;
-      line-height: 1.55;
+      line-height: 1.6;
     }
-    .wrap { max-width: 720px; margin: 0 auto; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 44px; }
     .hero {
-      background: linear-gradient(135deg, #0d4a3c, #07221b);
+      background: linear-gradient(145deg, #0d3a2d, #071f19);
       border: 1px solid var(--border);
       border-radius: 26px;
       padding: 28px 22px;
       text-align: center;
-      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .logo {
+      width: 82px;
+      height: 82px;
+      border-radius: 20px;
+      border: 2px solid rgba(229, 193, 88, 0.65);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+      margin-bottom: 12px;
     }
     .badge {
       display: inline-block;
-      background: rgba(240, 199, 94, 0.16);
-      color: var(--gold);
-      border: 1px solid var(--gold);
-      border-radius: 999px;
       padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(229, 193, 88, 0.16);
+      border: 1px solid rgba(229, 193, 88, 0.45);
+      color: var(--gold);
       font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      margin-bottom: 12px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      margin-bottom: 10px;
     }
-    h1 { font-size: 30px; margin-bottom: 8px; }
-    .sub { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+    h1 { font-size: 32px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .sub { color: var(--muted); font-size: 15px; max-width: 600px; margin: 0 auto 22px; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 14px;
-      margin-top: 16px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(94, 234, 212, 0.22);
-      border-radius: 20px;
-      padding: 20px;
       text-align: left;
     }
-    .card h2 { font-size: 18px; color: var(--gold); margin-bottom: 6px; }
+    .card {
+      background: rgba(7, 26, 21, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+    }
+    .card h2 { font-size: 17px; color: var(--gold); margin-bottom: 6px; }
     .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 14px; }
     .btn {
       display: block;
       width: 100%;
       text-align: center;
+      padding: 12px 14px;
+      border-radius: 13px;
+      font-weight: 800;
+      font-size: 14px;
       text-decoration: none;
-      padding: 13px 16px;
-      border-radius: 14px;
-      font-weight: 700;
-      font-size: 14.5px;
-      margin-bottom: 8px;
       cursor: pointer;
       border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
+    .btn:active { transform: scale(0.98); }
     .btn-primary {
-      background: linear-gradient(90deg, #f5cf6b, #e3a72f);
-      color: #051c16;
+      background: linear-gradient(135deg, #f0d06b, var(--gold-dark));
+      color: #061c16;
+      margin-bottom: 8px;
     }
     .btn-watch {
-      background: linear-gradient(90deg, #5eead4, #14b8a6);
-      color: #04221b;
+      background: #144d3d;
+      color: #fff;
+      border: 1px solid rgba(229, 193, 88, 0.45);
+      margin-bottom: 8px;
     }
     .btn-copy {
-      background: rgba(255,255,255,0.08);
-      color: var(--text);
-      font-size: 12.5px;
-      padding: 9px 12px;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-weight: 600;
+      font-size: 13px;
     }
     .section {
       margin-top: 20px;
       background: var(--card);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 20px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
       padding: 20px;
     }
-    .section h3 { color: var(--mint); font-size: 16px; margin-bottom: 10px; }
+    .section h3 { color: var(--gold); font-size: 16.5px; margin-bottom: 10px; }
     ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
-    li { margin-bottom: 6px; }
+    li { margin-bottom: 7px; }
+    li strong { color: #fff; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid rgba(229, 193, 88, 0.35);
+      display: block;
+    }
     footer {
       text-align: center;
-      color: #7ea398;
-      font-size: 12.5px;
+      color: #8ab0a3;
+      font-size: 13px;
       margin-top: 26px;
     }
     footer a { color: var(--gold); text-decoration: none; }
@@ -110,21 +135,23 @@
 <body>
   <div class="wrap">
     <div class="hero">
-      <div class="badge">v4.5.0 PRO • TAMAMEN REKLAMSIZ</div>
+      <img class="logo" src="logo.png" alt="Huzur Vakti Logo" />
+      <br />
+      <div class="badge">v6.3.0 PRO • TAMAMEN REKLAMSIZ</div>
       <h1>Huzur Vakti</h1>
-      <p class="sub">Namaz Vakitleri, Sesli &amp; Tecvidli Mushaf, Gerçekçi Tesbih, Dualar, Kıble ve Samsung Galaxy Watch (Wear OS) Desteği</p>
+      <p class="sub">Namaz Vakitleri, Tek Satır Sade Tecvidli Mushaf, Gerçekçi Ahşap Sesli Tesbih, Tavaf &amp; Sa'y, Canlı Cami Forumu ve Samsung Galaxy Watch Desteği</p>
 
       <div class="grid">
         <div class="card">
-          <h2>Android Telefon (v4.5.0 Pro)</h2>
-          <p>Tüm Android cihazlarla uyumlu, reklamsız ve çevrimiçi güncellenen tam sürüm.</p>
-          <a class="btn btn-primary" href="https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk" download>Telefon APK İndir (v4.5.0)</a>
+          <h2>Android Telefon (v6.3.0)</h2>
+          <p>Tüm Android cihazlarla uyumlu, tamamen reklamsız, çevrimdışı mimari görselli tam sürüm.</p>
+          <a class="btn btn-primary" href="https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk" download>Telefon APK İndir (v6.3.0)</a>
           <button class="btn btn-copy" onclick="kopyala('https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk', this)">İndirme Linkini Kopyala</button>
         </div>
 
         <div class="card">
-          <h2>Samsung Galaxy Watch (v4.5.0)</h2>
-          <p>Wear OS (Watch 4/5/6/7/8) için 32-bit uyumlu, 81 il destekli özel saat uygulaması.</p>
+          <h2>Samsung Galaxy Watch (Wear OS)</h2>
+          <p>Galaxy Watch 4/5/6/7/8 için 32-bit uyumlu, 81 il destekli özel saat uygulaması.</p>
           <a class="btn btn-watch" href="https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk" download>Saat APK İndir (Wear OS)</a>
           <button class="btn btn-copy" onclick="kopyala('https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk', this)">Saat Linkini Kopyala</button>
         </div>
@@ -132,18 +159,27 @@
     </div>
 
     <div class="section">
-      <h3>v4.5.0 Pro Yenilikleri</h3>
+      <h3>v6.3.0 Yenilikleri</h3>
       <ul>
-        <li><strong>Bildirim Güvenilirliği:</strong> Vakit bazlı aç/kapa seçimi ve hatalı geri sayım/erken bildirim düzeltmeleri.</li>
-        <li><strong>3D Fiziksel Tesbih:</strong> Ahşap boncuk sesli, 4 farklı malzeme temalı (Kuka, Kehribar, Zümrüt, Oltu) dokunmalı ve kaydırmalı tesbih.</li>
-        <li><strong>Akıcı Mushaf Okuma:</strong> Titreme ve satır kayması giderildi, katlanabilir mini ses çubuğu ve modern üst Tecvid bildirimi eklendi.</li>
-        <li><strong>Canlı GPS Camiler &amp; Esma Zikri:</strong> Anlık GPS ile gerçek mesafe ölçümü; Esmaül Hüsna'da dokununca açılan zikir ve paylaşım kartı.</li>
-        <li><strong>Samsung Galaxy Watch v4.0:</strong> Geri kaydırmada kapanma sorunu çözüldü, 81 il + Bandırma tam şehir seçici eklendi.</li>
+        <li><strong>Anında 6 Vakit Şeridi:</strong> Ana ekran açıldığı anda kaydırmadan tüm 6 vakti tek satırda görün; aktif vakit altın çerçeveyle vurgulanır.</li>
+        <li><strong>Sadeleştirilmiş Mushaf &amp; Tam Ekran Kitap:</strong> Tek satırlık kontrol çubuğu ve açılır okuma ayarları ile çok daha geniş ve ferah Kur'an okuma alanı.</li>
+        <li><strong>Kâbe-i Muazzama, Tavaf &amp; Sa'y:</strong> 7 şavt tavaf sayacı, köşe duaları, Safa–Merve Sa'y ve Kutsal Mekânlar rehberi.</li>
+        <li><strong>Mazeret / Duraklatma Modu &amp; Canlı Cami Forumu:</strong> Namaz takibinde seri koruyucu duraklatma, kalıcı forum oturumu ve tam hesap yönetimi.</li>
+        <li><strong>Zümrüt-Altın Widget &amp; 5 Bildirim Sesi:</strong> Ana ekran widget'ı, kilit ekranı çubuğu ve reklamsız huzurlu deneyim.</li>
       </ul>
     </div>
 
+    <div class="section">
+      <h3>Uygulama İçi Mimari Görseller</h3>
+      <div class="gallery">
+        <img src="kabe_banner.jpg" alt="Kâbe-i Muazzama" />
+        <img src="medine_banner.jpg" alt="Mescid-i Nebevî" />
+        <img src="cami_banner.jpg" alt="Osmanlı Camii" />
+      </div>
+    </div>
+
     <footer>
-      Geliştirici: <strong>Aspar</strong> • <a href="./index.html">Gizlilik Politikası</a>
+      <p>Geliştirici: <strong>Aspar</strong> • <a href="./index.html">Gizlilik Politikası</a> • <a href="mailto:aspardeveloper@gmail.com">aspardeveloper@gmail.com</a></p>
     </footer>
   </div>
 
@@ -151,13 +187,12 @@
     function kopyala(url, btn) {
       if (navigator.clipboard) {
         navigator.clipboard.writeText(url).then(function() {
-          const eski = btn.textContent;
+          var eski = btn.textContent;
           btn.textContent = 'Kopyalandı ✓';
-          setTimeout(() => btn.textContent = eski, 2000);
+          setTimeout(function() { btn.textContent = eski; }, 1800);
         });
       }
     }
   </script>
-<p style="text-align:center;font-size:13px;opacity:0.8;margin:18px 0;">Resmi İletişim: <a href="mailto:aspardeveloper@gmail.com">aspardeveloper@gmail.com</a></p>
 </body>
 </html>

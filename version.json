@@ -1,10 +1,10 @@
 {
-  "version": "4.5.0",
-  "build": 18,
+  "version": "6.3.0",
+  "build": 26,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "v4.5.0 (Build 18): Tam yetkili Cami Forumu rol sistemi (Baş Yönetici / Alt Yönetici / Cemaat), cinsiyet kilidi, Yönetici Paneli Üyeler & Yetkiler sekmesi, düzeltilmiş Kitap Modu, sesli dualar üst sırada ve resmi iletişim e-postası (aspardeveloper@gmail.com).",
+  "notes": "v6.3.0 (Build 26): Ana ekranda kaydırmadan 6 vakti anında gösteren hızlı vakit şeridi, Namaz Takibinde seri koruyucu Mazeret (Duraklatma) Modu, Altın-Zümrüt uyumlu yenilenen Android Ana Ekran Widgetı ve 5 bildirim sesinin tam doğrulaması.",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html"
 }
