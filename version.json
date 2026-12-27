@@ -1,10 +1,10 @@
 {
-  "version": "9.2.0",
-  "build": 33,
+  "version": "10.2.0",
+  "build": 37,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "v9.0.0: Peygamberler ana ekrana geri eklendi, tüm 5 Mevlid bahri + Mevlid Duası + 14 kıssa ve çocuk hikayesi gerçek Türkçe sesli anlatımla (20 MP3) bağlandı, adım adım Cenaze İş ve İşlemleri Rehberi (Çocuk Modu korumalı) eklendi, modern 2026 yazı/dialog tasarımı, görünür profil kamera butonu, yalnızca GPS camileri (sahte cami ekleme kaldırıldı) ve forumda Cemaat yerine Üye etiketi.",
+  "notes": "v10.2.0: Tam ekran Üyelik Kaydı & Giriş sayfası, Kullanım Koşulları ve 6698 sayılı KVKK metni, oturum kapatırken otomatik bulut yedekleme ve tekrar girişte geri yükleme, Cami Forumunda mesaj düzenleme, silme, yanıtlama, sabitleme ve şikayet sistemi, yüksek kontrastlı Tecvid renkleri, sade Zikirmatik arayüzü ve sıcak ahşap tesbih sesi, güvenli 5 vakit serisi ve animasyonlu tebrik ekranı, Wear OS marka temizliği.",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html"
 }
