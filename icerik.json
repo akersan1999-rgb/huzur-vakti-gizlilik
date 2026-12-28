@@ -1,5 +1,5 @@
 {
-  "guncellemeTarihi": "2026-12-25",
+  "guncellemeTarihi": "2026-12-28",
   "ekDualar": [
     {
       "id": "online_huzur_1",
@@ -80,6 +80,22 @@
     {
       "soz": "Güzel söz sadakadır.",
       "kaynak": "Buhârî, Edeb 34"
+    },
+    {
+      "soz": "Sabır, ilk musibet anında gösterilendir.",
+      "kaynak": "Buhârî, Cenâiz 32"
+    },
+    {
+      "soz": "Merhamet etmeyene merhamet edilmez.",
+      "kaynak": "Buhârî, Edeb 18"
+    },
+    {
+      "soz": "Mümin, insanlarla iyi geçinen ve kendisiyle iyi geçinilen kimsedir.",
+      "kaynak": "Ahmed b. Hanbel, Müsned"
+    },
+    {
+      "soz": "Allah, işini güzel ve sağlam yapan kulunu sever.",
+      "kaynak": "Beyhakî, Şuabü'l-Îmân"
     }
   ],
   "guncellemeModu": "haftalik",
@@ -92,6 +108,80 @@
       "ozet": "Osmanlı mahallelerinde veren elin alan eli görmediği zarif yardımlaşma kültürü.",
       "icerik": "Eski İstanbul ve Anadolu mahallelerinde cami avlularının sessiz köşelerinde oyuklu mermer sütunlar bulunurdu. İmkânı olanlar gece vakti bu taşın oyuğuna para bırakır, ihtiyacı olanlar ise yalnızca ihtiyacı kadarını alıp kalanını başka bir muhtaca bırakırdı.",
       "ibret": "En makbul iyilik, insan onurunu koruyarak gizlice yapılandır."
+    }
+  ],
+  "ekHikayeler": [
+    {
+      "id": "canli_imam_gazali_ilim",
+      "kategori": "İbretlik",
+      "baslik": "İmam Gazâlî ve Yol Kesenlerin Dersi",
+      "altBaslik": "İlim Kalpte Olmalıdır • İbretlik Kıssa",
+      "arapcaHat": "رَبِّ زِدْنِي عِلْمًا",
+      "sahne": "yildizliGece",
+      "metin": "Genç yaşta ilim tahsili için Cürcân'a giden İmam Gazâlî (rh.a.), yıllar boyunca hocalarının ağzından dinlediği bütün dersleri büyük bir özenle defterlere yazmıştı. Memleketi Tûs'a dönerken kervanları yol kesen eşkıyalar tarafından durduruldu.\n\nEşkıyalar kervandaki bütün eşyaları ve Gazâlî'nin sırtındaki heybesini aldı. Genç âlim, eşkıya başının peşinden koşarak yalvardı: \"Ne olur bütün eşyalarım sizin olsun ama şu defterlerimi geri verin! Onlar benim yıllarca emek verip topladığım ilmimdir.\"\n\nEşkıya başı kahkaha atarak şu unutulmaz cevabı verdi: \"Sen nasıl âlimsin ki, defterlerin elinden alınınca ilimsiz kalıyorsun? Kâğıtta duran ilim değil, kalpte ve zihinde yerleşen ilim gerçektir!\"\n\nBu söz Gazâlî'nin kalbine bir şimşek gibi düştü. Defterlerini geri aldıktan sonra Tûs'a döndü ve tam üç yıl boyunca bütün öğrendiklerini ezberleyip gönlüne nakşetti. Öyle ki bir daha hiçbir eşkıya onun ilmini elinden alamayacaktı.",
+      "ders": "Gerçek ilim yalnızca defterlerde veya ekranlarda değil, kalpte ve amelde yaşayan ilimdir.",
+      "kaynak": "İbnü'l-Cevzî • İslam İlim Tarihi Menkıbeleri",
+      "sesUrl": ""
+    },
+    {
+      "id": "canli_hz_ayse_comertlik",
+      "kategori": "Sahabe Hayatları",
+      "baslik": "Hz. Âişe (r.a.) ve Tek Hurmanın Bereketi",
+      "altBaslik": "İnfak ve İsar Ahlakı • Sahabe Kıssası",
+      "arapcaHat": "وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ",
+      "sahne": "colHilal",
+      "metin": "Oruçlu olduğu sıcak bir Medine gününde Hz. Âişe'nin (r.a.) kapısına ihtiyaç sahibi bir kadın iki küçük kızıyla birlikte geldi. Evde iftar için ayrılmış tek bir hurmadan başka hiçbir yiyecek yoktu.\n\nHz. Âişe (r.a.) hiç düşünmeden o tek hurmayı kadına uzattı. Anne, hurmayı ikiye bölüp birer parçasını kızlarına verdi; kendisi hiç yemeden dua ederek kapıdan ayrıldı.\n\nAkşam Peygamber Efendimiz (s.a.v.) eve geldiğinde Hz. Âişe bu hâdiseyi anlattı. Efendimiz (s.a.v.) tebessüm ederek şöyle buyurdu: \"Kim bu kız çocukları sebebiyle bir imtihana tabi tutulur da onlara güzel muamele ederse, o çocuklar kendisi için cehennem ateşine karşı bir perde olurlar.\"\n\nAz olanı gönülden paylaşmak, çok olanı saklamaktan kat kat bereketlidir. Hz. Âişe'nin evi, yoklukta bile cömertliğin en yüksek mektebi olmuştu.",
+      "ders": "İnfak çokluktan değil, gönül zenginliğinden doğar; paylaşılan bir hurma bile rahmet kapılarını açar.",
+      "kaynak": "Buhârî, Zekât 10 • Müslim, Birr 147",
+      "sesUrl": ""
+    },
+    {
+      "id": "canli_mevlana_sevgi",
+      "kategori": "İbretlik",
+      "baslik": "Mevlânâ ve Kırık Testinin Hikmeti",
+      "altBaslik": "Anadolu İrfanı • Şükür ve Kusurları Örtme",
+      "arapcaHat": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
+      "sahne": "zeytinBahcesi",
+      "metin": "Eski Anadolu köylerinden birinde bir saka, her sabah pınardan iki büyük testiyle eve su taşırmış. Testilerden biri sapasağlam, diğeri ise kenarından hafifçe çatlakmış. Yolun sonuna varıldığında sağlam testi ağzına kadar dolu, çatlak testi ise yarı dolu kalırmış.\n\nÇatlak testi yıllarca bundan utanmış ve bir gün sakaya mahcupça sormuş: \"Benim yüzümden emeğinin yarısı boşa gidiyor, neden beni hâlâ taşıyorsun?\"\n\nSaka gülümseyerek yolun kenarını işaret etmiş: \"Bak, senin tarafındaki yol kenarında rengârenk kır çiçekleri açmış, sağlam testinin tarafı ise kupkuru. Senin çatlağını bildiğim için o tarafa çiçek tohumları ekmiştim. Her gün sen onları suladın ve bütün köy o çiçeklerin kokusuyla şenlendi.\"\n\nİnsan bazen kendindeki eksikliği kusur sanır; oysa Allah'ın hikmetiyle o eksiklik başkalarının bahçesine rahmet ve güzellik taşır.",
+      "ders": "Kusurlara değil hikmete bakmak, insanın hem kendine hem çevresine merhametle yaklaşmasını sağlar.",
+      "kaynak": "Anadolu İrfan ve Tasavvur Geleneği",
+      "sesUrl": ""
+    },
+    {
+      "id": "canli_hz_hasan_huseyin_abdest",
+      "kategori": "Sahabe Hayatları",
+      "baslik": "Hz. Hasan ve Hz. Hüseyin'in Zarif Uyarısı",
+      "altBaslik": "Nezaketle Doğruyu Öğretmek",
+      "arapcaHat": "وَقُولُوا لِلنَّاسِ حُسْنًا",
+      "sahne": "camiKubbe",
+      "metin": "Henüz küçük yaşlarda olan Hz. Hasan ve Hz. Hüseyin (r.a.), bir gün mescidin avlusunda yaşlı bir amcanın abdest aldığını gördüler. Ancak amca heyecandan ya da bilmediğinden abdestin bazı rükünlerini eksik yapıyordu.\n\nİki kardeş, yaşlı bir büyüğü doğrudan uyarmakla onu utandırmaktan çekindiler. Bunun yerine yanına yaklaşıp edeple şöyle dediler: \"Amcacığım, ikimiz hangimizin daha güzel abdest aldığını merak ediyoruz. Siz hakem olur musunuz, biz sırayla abdest alalım?\"\n\nYaşlı adam sevgiyle kabul etti. Hz. Hasan ve Hz. Hüseyin tek tek, bütün sünnetlerine riayet ederek abdest aldılar. Onları izleyen yaşlı adam gözleri dolarak gülümsedi: \"Evlatlarım, ikiniz de ne güzel abdest alıyorsunuz! Asıl abdesti yanlış alan benmişim, siz bana kırmadan doğrusunu öğrettiniz.\"",
+      "ders": "Bir yanlışı düzeltmenin en güzel yolu, karşındakinin onurunu kırmadan nezaketle örnek olmaktır.",
+      "kaynak": "Kenzü'l-Ummâl • İslam Ahlak Kıssaları",
+      "sesUrl": ""
+    },
+    {
+      "id": "canli_cocuk_ekmek_kirintisi",
+      "kategori": "Çocuk Hikayeleri",
+      "baslik": "Serçelerin Misafiri Küçük Yusuf",
+      "altBaslik": "İsraftan Kaçınma ve Merhamet",
+      "arapcaHat": "كُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا",
+      "sahne": "zeytinBahcesi",
+      "metin": "Küçük Yusuf kahvaltıdan sonra tabağında kalan ekmek kırıntılarını çöpe dökmek üzereyken babaannesi elinden tuttu: \"Yavrum, ekmek Rabbimizin en güzel nimetidir. Gel bu kırıntıları pencerenin önündeki küçük ahşap tabağa koyalım.\"\n\nYusuf merakla kırıntıları pencere kenarına serpti ve geriye çekilip bekledi. Çok geçmeden üç minik serçe cıvıldayarak pencereye kondu ve neşeyle kırıntıları yemeye başladı.\n\nYusuf o günden sonra hem tabağına yiyebileceği kadar yemek almayı öğrendi hem de her sabah pencerenin önündeki serçe dostlarını unutmadı. İsraf etmemenin, başka bir canlının karnını doyurmak kadar güzel bir ibadet olduğunu kalbine yazdı.",
+      "ders": "Nimete şükür israf etmemekle başlar; küçük bir merhamet bütün güne neşe katar.",
+      "kaynak": "A'râf Suresi 31 ilhamıyla çocuk ahlak hikayesi",
+      "sesUrl": ""
+    },
+    {
+      "id": "canli_hz_bilal_medine_hasreti",
+      "kategori": "Sahabe Hayatları",
+      "baslik": "Hz. Bilâl'in Son Ezanı ve Medine Hasreti",
+      "altBaslik": "Peygamber Sevgisi • Duygulu Kıssa",
+      "arapcaHat": "أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+      "sahne": "camiKubbe",
+      "metin": "Peygamber Efendimiz'in (s.a.v.) vefatından sonra Hz. Bilâl-i Habeşî (r.a.), Medine'de ezan okurken \"Eşhedü enne Muhammeden Resûlullah\" kısmına geldiğinde hıçkırıklara boğulup devam edemez olmuştu. Bu derin hasrete dayanamayarak Şam'a yerleşti.\n\nYıllar sonra bir gece rüyasında Peygamber Efendimiz'i gördü ve sabah erkenden Medine'ye doğru yola çıktı. Mescid-i Nebevî'ye vardığında Hz. Hasan ve Hz. Hüseyin onu kucaklayıp \"Ey Bilâl, dedemizin zamanındaki gibi bir kez daha ezan okumanı istiyoruz\" diye rica ettiler.\n\nHz. Bilâl bu ricayı kıramayıp mescidin damına çıktı ve \"Allâhu Ekber\" diye seslendi. O tanıdık, yanık ses Medine sokaklarında yankılanınca bütün şehir gözyaşlarıyla sokaklara döküldü; o gün Medine, Efendimiz'in (s.a.v.) vefatından sonraki en duygulu sabahını yaşadı.",
+      "ders": "Hakiki sevgi zamanla eksilmez; samimi muhabbet kalpleri diri tutar.",
+      "kaynak": "İbn Asâkir, Târîhu Dımaşk",
+      "sesUrl": ""
     }
   ]
 }
