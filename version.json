@@ -1,6 +1,6 @@
 {
-  "version": "10.17.0",
-  "build": 55,
+  "version": "10.18.1",
+  "build": 57,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
@@ -8,5 +8,5 @@
   "notes": "v10.4.0: Diyanet Türkçe Hutbeler tablosundan (PDF + WORD) birebir tam metin çekme ve resmi PDF açma, zenginleştirilmiş Huzur Vakti başlıkları, günlük 5 vakit ilerleme çubuğu ve Manevi Rozetli yeni Profil ekranı, her hafta otomatik yenilenen Haftanın Kıssası ve Haftanın Peygamberi arşiv seçkisi.",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
   "notlar": "v10.13.2: GitHub Actions derleme hatası düzeltildi (hikayeler_ekrani.dart, yonetici_paneli_ekrani.dart ve moderasyon_servisi.dart). Tüm v10.13.0 özellikleri eksiksiz korundu.",
-  "release_notes": "v10.17.0: Rastgele cami ekleme kapatıldı (sadece haritada doğrulanmış 5 km camiler, istisnai yeni forum açma yalnızca Üst Yöneticiye özel), Alt Yönetici atamada harita doğrulamalı cami seçici, Cami Forumunda aktif kullanıcı bilgi şeridi ve profil boşluk düzeltmesi."
+  "release_notes": "v10.18.0: Alt Yöneticilerin Üst Yönetici mesajlarını gizleme/silme açığı kapatıldı, Duyurular kanalında resmi duyuru metni kuralı (en az 25 karakter / sohbet engeli), cami gir-çık bekleme süreleri (6s/24s) ve spam ban koruması, kompakt moderasyon butonları ve gizlilik bilgilendirmesi."
 }
