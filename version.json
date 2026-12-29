@@ -1,8 +1,8 @@
 {
-  "version": "12.4.0",
-  "build": 77,
-  "watchVersion": "4.5.1",
-  "watchBuild": 16,
+  "version": "12.4.1",
+  "build": 78,
+  "watchVersion": "4.6.0",
+  "watchBuild": 18,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
