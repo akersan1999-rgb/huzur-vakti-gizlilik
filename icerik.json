@@ -1,6 +1,28 @@
 {
-  "guncellemeTarihi": "2026-12-28",
+  "guncellemeTarihi": "2026-12-29",
   "ekDualar": [
+    {
+      "id": "nikah_duasi_v21",
+      "kategori": "Aile & Nikâh",
+      "baslik": "Nikâh Duası (Evlilik Bereketi)",
+      "arapca": "اللَّهُمَّ بَارِكْ لَهُمَا وَبَارِكْ عَلَيْهِمَا وَاجْمَعْ بَيْنَهُمَا فِي خَيْرٍ، اللَّهُمَّ أَلِّفْ بَيْنَهُمَا كَمَا أَلَّفْتَ بَيْنَ آدَمَ وَحَوَّاءَ، وَبَيْنَ مُحَمَّدٍ ﷺ وَخَدِيجَةَ الْكُبْرَى، وَبَيْنَ عَلِيٍّ وَفَاطِمَةَ الزَّهْرَاءِ",
+      "okunus": "Allâhümme bârik lehümâ ve bârik aleyhimâ vecma' beynehümâ fî hayr. Allâhümme ellif beynehümâ kemâ ellefte beyne Âdeme ve Havvâ, ve beyne Muhammedin (s.a.v.) ve Hadîcetel-Kübrâ, ve beyne Aliyyin ve Fâtımetez-Zehrâ.",
+      "anlam": "Allah'ım! Bu evliliği mübarek eyle; eşler arasına Hz. Âdem ile Hz. Havvâ, Hz. Muhammed (s.a.v.) ile Hz. Hatice ve Hz. Ali ile Hz. Fâtıma arasındaki gibi sevgi, merhamet, sadakat ve ülfet nasip eyle. Onları hayır üzere birleştir. Âmin.",
+      "kaynak": "Ebû Dâvûd, Nikâh 36; Diyanet Nikâh Duası",
+      "anlatici": "Huzur Vakti Hoca Anlatıcısı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_nikah.mp3"
+    },
+    {
+      "id": "hasr_son_uc_ayet_v21",
+      "kategori": "Kur'an Sureleri",
+      "baslik": "Haşr Suresi Son 3 Ayeti (Hüvallâhüllezî • 22-24)",
+      "arapca": "هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ ۖ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ ۖ هُوَ الرَّحْمَٰنُ الرَّحِيمُ ۝ هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ ۚ سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ ۝ هُوَ اللَّهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ ۖ لَهُ الْأَسْمَاءُ الْحُسْنَىٰ ۚ يُسَبِّحُ لَهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ الْحَكِيمُ ۝",
+      "okunus": "Hüvallâhüllezî lâ ilâhe illâ hû, âlimü'l-gaybi veş-şehâdeh, hüve'r-rahmânü'r-rahîm. Hüvallâhüllezî lâ ilâhe illâ hû, el-melikü'l-kuddûsü's-selâmü'l-mü'minü'l-müheyminü'l-azîzü'l-cebbârü'l-mütekebbir. Sübhânallâhi ammâ yüşrikûn. Hüvallâhü'l-hâliku'l-bâriu'l-musavviru lehü'l-esmâü'l-hüsnâ. Yüsebbihu lehû mâ fis-semâvâti vel-ard, ve hüve'l-azîzü'l-hakîm.",
+      "anlam": "O, kendisinden başka hiçbir ilah bulunmayan Allah'tır. Gaybı da görünen âlemi de bilendir. O Rahmân'dır, Rahîm'dir. O, Melik, Kuddûs, Selâm, Mü'min, Müheymin, Azîz, Cebbâr, Mütekebbir'dir. Allah, müşriklerin ortak koştuklarından münezzehtir. O, yaratan, yoktan var eden, şekil veren Allah'tır. En güzel isimler O'nundur. Göklerde ve yerde ne varsa O'nu tesbih eder. O, mutlak güç ve hikmet sahibidir. (Sabah-akşam okunması büyük faziletlidir.)",
+      "kaynak": "Haşr Suresi 22–24; Tirmizî, Fedâilü'l-Kur'ân 22",
+      "anlatici": "Huzur Vakti Hoca Anlatıcısı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_hasr_22_24.mp3"
+    },
     {
       "id": "online_huzur_1",
       "kategori": "Sıkıntı & Huzur",
@@ -21,7 +43,7 @@
       "anlam": "Allah'ım! Beni helal rızkınla yetindirip haramdan uzak tut; lütfunla senden başkasına muhtaç eyleme.",
       "kaynak": "Tirmizî, Deavât 110",
       "anlatici": "Huzur Vakti Hoca Anlatıcısı",
-      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_gonul_ferahligi.mp3"
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_hatim_bereket.mp3"
     },
     {
       "id": "online_aile_1",
@@ -43,7 +65,7 @@
       "anlam": "Allah'ım! Bedenime, kulağıma ve gözüme afiyet ver. Senden başka ilah yoktur.",
       "kaynak": "Ebû Dâvûd, Edeb 101",
       "anlatici": "Huzur Vakti Hoca Anlatıcısı",
-      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_aile_huzuru.mp3"
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_sifa_ve_huzur.mp3"
     },
     {
       "id": "online_sabah_1",
@@ -65,7 +87,51 @@
       "anlam": "Rabbim! Gireceğim yere doğrulukla girmemi, çıkacağım yerden doğrulukla çıkmamı sağla ve katından bana yardımcı bir güç ver.",
       "kaynak": "İsrâ Suresi, 80. Ayet",
       "anlatici": "Huzur Vakti Hoca Anlatıcısı",
-      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_faydali_ilim.mp3"
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_hatim_bereket.mp3"
+    },
+    {
+      "id": "online_namaz_tesbihat_v11",
+      "kategori": "Namaz Duaları",
+      "baslik": "Namaz Sonrası Tesbihat ve Huzur Duası",
+      "arapca": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "okunus": "Allâhümme entes-selâmü ve minkes-selâm, tebârekte yâ zel-celâli vel-ikrâm.",
+      "anlam": "Allah'ım! Sen selâmsın, selâmet ve esenlik Sendendir. Ey celâl ve ikram sahibi Rabbim, Sen ne yücesin.",
+      "kaynak": "Müslim, Mesâcid 135",
+      "anlatici": "Huzur Vakti Hoca • Erkek Anlatıcı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_namaz_tesbihat.mp3"
+    },
+    {
+      "id": "online_tevbe_tuncina_v11",
+      "kategori": "Tevbe & İstiğfar",
+      "baslik": "Tevbe, Mağfiret ve Salât-ı Tüncînâ Duası",
+      "arapca": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلٰهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ",
+      "okunus": "Allâhümme ente Rabbî lâ ilâhe illâ ente halaktenî ve ene abdüke.",
+      "anlam": "Allah'ım! Sen benim Rabbimsin, Senden başka ilâh yoktur. Beni Sen yarattın, ben Senin kulunum; günahlarımı bağışla.",
+      "kaynak": "Buhârî, Deavât 2 (Seyyidü'l-İstiğfar)",
+      "anlatici": "Huzur Vakti Hoca • Erkek Anlatıcı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_tevbe_istigfar.mp3"
+    },
+    {
+      "id": "online_nazar_korunma_v11",
+      "kategori": "Korunma & Nazar",
+      "baslik": "Nazar, Haset ve Kötülükten Korunma Duası",
+      "arapca": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "okunus": "Eûzü bi-kelimâtillâhit-tâmmâti min şerri mâ halak.",
+      "anlam": "Yarattığı şeylerin şerrinden Allah'ın eksiksiz kelimelerine sığınırım.",
+      "kaynak": "Müslim, Zikir 54",
+      "anlatici": "Huzur Vakti Hoca • Erkek Anlatıcı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_nazar_korunma.mp3"
+    },
+    {
+      "id": "online_ramazan_iftar_v11",
+      "kategori": "Ramazan & Kandil",
+      "baslik": "Ramazan, İftar ve Kadir Gecesi Duası",
+      "arapca": "اللَّهُمَّ لَكَ صُمْتُ وَبِكَ آمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+      "okunus": "Allâhümme leke sumtü ve bike âmentü ve aleyke tevekkeltü ve alâ rızkıke eftartü.",
+      "anlam": "Allah'ım! Senin rızan için oruç tuttum, Sana inandım, Sana güvendim ve Senin verdiğin rızıkla orucumu açtım.",
+      "kaynak": "Ebû Dâvûd, Savm 22",
+      "anlatici": "Huzur Vakti Hoca • Erkek Anlatıcı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/dua_hoca_ramazan_iftar.mp3"
     }
   ],
   "ekSozler": [
@@ -202,6 +268,26 @@
       "kaynak": "İbn Asâkir, Târîhu Dımaşk",
       "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/hz_bilal_son_ezan.mp3",
       "anlatici": "Huzur Vakti Hoca Anlatıcısı (Aralık 2026)"
+    },
+    {
+      "id": "canli_hz_omer_sutcu_kiz",
+      "kategori": "Sahabe Kıssaları",
+      "baslik": "Hz. Ömer (r.a.) ve Sütçü Kızın Dürüstlüğü",
+      "ozet": "Kimsenin görmediği gecede \"Ömer görmese de Allah görüyor\" diyen genç kızın unutulmaz takva dersi.",
+      "metin": "Hazreti Ömer (r.a.), halifeliği döneminde geceleri Medine sokaklarını dolaşıp halkın hâlini kontrol ederdi. Bir gece bir evin duvarına yaslandığında içeriden bir anne ile kızının konuşmasını duydu. Anne, \"Kızım, sabaha kadar süte biraz su kat da bereketlensin\" diyordu. Genç kız ise tereddüt etmeden: \"Anneciğim, halife Hazreti Ömer süte su katmayı yasaklamadı mı?\" dedi. Annesi \"Bu vakitte Ömer bizi nereden görecek?\" deyince o güzel ahlaklı kız tarihe kazınan şu sözü söyledi: \"Anneciğim, Ömer bizi görmese de Ömer'in Rabbi Allah bizi görüyor!\"\n\nHz. Ömer bu ihlas ve dürüstlüğe hayran kaldı ve o kızı oğlu Âsım ile evlendirdi; adaletiyle meşhur Ömer bin Abdülazîz işte bu mübarek soydan dünyaya geldi.",
+      "ders": "Gerçek dürüstlük, kimsenin görmediği yerde Allah'ın gördüğünü bilerek doğru kalmaktır.",
+      "anlatici": "Huzur Vakti Hoca • Erkek Anlatıcı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/hz_omer_sutcu_kiz.mp3"
+    },
+    {
+      "id": "canli_osmanli_zimem_defteri",
+      "kategori": "İbret & Hikmet",
+      "baslik": "Osmanlı Zarafeti: Zimem Defteri Geleneği",
+      "ozet": "Sağ elin verdiğini sol elin bilmediği, vereni kibirden alanı mahcubiyetten koruyan eşsiz yardımlaşma kültürü.",
+      "metin": "Osmanlı medeniyetinde infak ve yardımlaşmanın en zarif örneklerinden biri Zimem Defteri geleneğiydi. Özellikle Ramazan aylarında hali vakti yerinde olan hayırseverler, hiç tanımadıkları mahallelerin bakkal ve manavlarına girer, \"Lütfen zimem yani veresiye defterinizi çıkarır mısınız?\" diye sorardı. Defterin başından, ortasından veya sonundan rastgele sayfalar açar, \"Şu sayfaların toplam borcunu hesaplayın\" diyerek tamamını öder ve sayfaları sildirirdi.\n\nBorcunu ödeyen kişi kime yardım ettiğini bilmez, borcu silinen ihtiyaç sahibi de kimin ödediğini hiç öğrenmezdi. Böylece hem verenin kalbi kibirden korunur hem de alanın onuru incitilmezdi.",
+      "ders": "İyiliğin en kıymetlisi, muhatabının onurunu incitmeden gizlice yapılan yardımdır.",
+      "anlatici": "Huzur Vakti Hoca • Erkek Anlatıcı",
+      "sesUrl": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/sesler/osmanli_zimem_defteri.mp3"
     }
   ],
   "aylikAnlaticiBandi": "Aylık Yeni Anlatıcılar • Her ay yeni Hoca seslendirmeleri, kıssalar ve dualar otomatik eklenir."
