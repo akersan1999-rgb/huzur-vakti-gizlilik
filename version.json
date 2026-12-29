@@ -1,11 +1,11 @@
 {
-  "version": "11.9.1",
-  "build": 72,
+  "version": "12.0.0",
+  "build": 73,
   "watchVersion": "4.1.0",
   "watchBuild": 4,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "v11.9.1 (Build 72): GitHub Actions release derleme düzeltmeleri, tam güvenlik sertleştirmesi, kapsamlı hukuki kullanım koşulları ve 25/25 Peygamber seslendirmesi.",
+  "notes": "v12.0.0 (Build 73): Yenilenmiş Zümrüt-Altın tasarım, modern Dualar/Sureler/Hatim oynatıcıları, Yönetici Özel Sohbeti & 6 Katmanlı Güvenlik Kalkanı, Cami Forumu yeni ekleme akışı ve canlı özel gün efektleri.",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
   "notlar": "v11.9.0 (Build 71) Güçlendirilmiş Cami Forumu Sözleşmesi & KVKK/5651 Güncellemesi: Google Firebase altyapı açıklaması, 5651 sayılı Kanun bireysel sorumluluk ve adli makam bildirim maddesi, tarikat/örgütlenme/IBAN/dolandırıcılık sıfır tolerans hükümleri, 3 aşamalı ihtar-ban ve web gizlilik sayfası senkronu.",
   "release_notes": "v10.18.0: Alt Yöneticilerin Üst Yönetici mesajlarını gizleme/silme açığı kapatıldı, Duyurular kanalında resmi duyuru metni kuralı (en az 25 karakter / sohbet engeli), cami gir-çık bekleme süreleri (6s/24s) ve spam ban koruması, kompakt moderasyon butonları ve gizlilik bilgilendirmesi."
