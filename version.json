@@ -1,12 +1,12 @@
 {
   "version": "12.4.0",
   "build": 77,
-  "watchVersion": "4.4.0",
-  "watchBuild": 14,
+  "watchVersion": "4.5.1",
+  "watchBuild": 16,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
-  "notes": "v12.4.0 (Build 77): Profil ekranı sadeleştirildi (tek satır ibadet özeti, açılır-kapanır Hesap Bilgilerim kartı), kolay rozet sistemi kaldırılarak gerçek kademeli (Bronz → Gümüş → Altın) Manevi Rozetler & Hedefler eklendi.",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
-  "notlar": "v11.9.0 (Build 71) Güçlendirilmiş Cami Forumu Sözleşmesi & KVKK/5651 Güncellemesi: Google Firebase altyapı açıklaması, 5651 sayılı Kanun bireysel sorumluluk ve adli makam bildirim maddesi, tarikat/örgütlenme/IBAN/dolandırıcılık sıfır tolerans hükümleri, 3 aşamalı ihtar-ban ve web gizlilik sayfası senkronu.",
-  "release_notes": "v10.18.0: Alt Yöneticilerin Üst Yönetici mesajlarını gizleme/silme açığı kapatıldı, Duyurular kanalında resmi duyuru metni kuralı (en az 25 karakter / sohbet engeli), cami gir-çık bekleme süreleri (6s/24s) ve spam ban koruması, kompakt moderasyon butonları ve gizlilik bilgilendirmesi."
+  "notes": "v12.4.0 (Build 77): Profil ekranı sadeleştirildi, kademeli (Bronz → Gümüş → Altın) Manevi Rozetler eklendi, 81 il + 973 ilçe çevrimdışı destek, 15 Türkçe girişli sesli dua, sıfır gecikmeli Kur'an geçişi. Saat v4.5.1 (Build 16): Galaxy Watch 4/5/6/7 tam uyumu, 81 il + 973 ilçe, Yakın Camiler ve telefonla aynı yeni logo.",
+  "notlar": "v12.4.0 (Build 77) & Saat v4.5.1 (Build 16): Yeni profil ve kademeli rozetler, 81 il + 973 ilçe, 15 Türkçe girişli sesli dua, Yakın Camiler ve Galaxy Watch tam uyumu.",
+  "release_notes": "v12.4.0 (Build 77) & Saat v4.5.1 (Build 16): Sadeleştirilmiş profil, Bronz/Gümüş/Altın manevi rozetler, 81 il + 973 ilçe, Türkçe girişli sesli dualar ve Wear OS v4.5.1 saat güncellemesi."
 }
