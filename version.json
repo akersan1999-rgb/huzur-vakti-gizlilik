@@ -1,12 +1,12 @@
 {
-  "version": "12.9.0",
-  "build": 83,
+  "version": "13.0.0",
+  "build": 84,
   "watchVersion": "4.6.0",
   "watchBuild": 18,
   "downloadUrl": "https://github.com/akersan1999-rgb/vakit-app/releases/latest/download/app-release.apk",
   "watchDownloadUrl": "https://github.com/akersan1999-rgb/huzur-vakti-saat/releases/latest/download/huzur-vakti-saat.apk",
   "url": "https://akersan1999-rgb.github.io/huzur-vakti-gizlilik/indir.html",
   "notes": "v12.6.0 (Build 80): Tüm uygulama genelinde tek tip, sade ve temayla %100 senkron arayüz — ana ekran kareleri, vakit kartları, profil ve yönetici paneli seçilen tema paletiyle birebir uyumlu.",
-  "notlar": "v12.9.0 (Build 83): Ramazan 2027 İmsakiyesi ve Takvim Diyanet ile birebir eşitlendi, forumdaki telefon emojileri uygulamaya özel vektör ikonlarla değiştirildi, Hadis-i Şerifler ekranına yüksek çözünürlüklü görsel başlık eklendi ve paylaşım kartları akıcı animasyonlu hale getirildi.",
+  "notlar": "v13.0.0 (Build 84): Ramazan 2027 İmsakiyesi ve Takvim Diyanet ile birebir eşitlendi, forumdaki telefon emojileri uygulamaya özel vektör ikonlarla değiştirildi, Hadis-i Şerifler ekranına yüksek çözünürlüklü görsel başlık eklendi ve paylaşım kartları akıcı animasyonlu hale getirildi.",
   "release_notes": "v12.4.0 (Build 77) & Saat v4.5.1 (Build 16): Sadeleştirilmiş profil, Bronz/Gümüş/Altın manevi rozetler, 81 il + 973 ilçe, Türkçe girişli sesli dualar ve Wear OS v4.5.1 saat güncellemesi."
 }
